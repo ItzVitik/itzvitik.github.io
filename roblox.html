@@ -2,9 +2,11 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw='; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Roblox - ItzVitik</title>
-    <meta name="description" content="ItzVitik builds for Roblox: Luau scripting, game UI and builds in Roblox Studio.">
+    <meta name="description" content="ItzVitik makes Roblox games: game UI, Luau scripting, thumbnails and icons, and maps built in Roblox Studio.">
     <meta name="theme-color" content="#0a0a0a">
     <link rel="icon" type="image/png" href="assets/img/favicon.png">
     <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -18,64 +20,90 @@
     <div id="cursor-dot" aria-hidden="true"></div>
     <header class="nav" id="nav">
         <a href="index.html" class="nav-logo" data-pl data-title="Home" aria-label="ItzVitik, home"><img src="assets/img/skin-head.png" alt="" width="28" height="28"><span>ItzVitik</span></a>
-        <nav class="nav-links" id="nav-links" aria-label="Main"><span class="nav-pill" aria-hidden="true"></span><a href="index.html" data-pl data-title="Home" data-spy="home">Home</a><a href="about.html" data-pl data-title="About" data-spy="about">About</a><a href="skills.html" data-pl data-title="Skills" data-spy="skills">Skills</a><a href="work.html" data-pl data-title="Work" data-spy="work">Work</a><a href="roblox.html" data-pl data-title="Roblox" data-spy="roblox">Roblox</a><a href="journey.html" data-pl data-title="Journey" data-spy="experience">Journey</a></nav>
+        <nav class="nav-links" id="nav-links" aria-label="Main">
+            <span class="nav-pill" aria-hidden="true"></span>
+            <a href="index.html" data-pl data-title="Home" data-spy="home">Home</a>
+            <a href="about.html" data-pl data-title="About" data-spy="about">About</a>
+            <a href="skills.html" data-pl data-title="Skills" data-spy="skills">Skills</a>
+            <a href="work.html" data-pl data-title="Work" data-spy="work">Work</a>
+            <a href="roblox.html" data-pl data-title="Roblox" data-spy="roblox">Roblox</a>
+            <a href="journey.html" data-pl data-title="Journey" data-spy="experience">Journey</a>
+        </nav>
         <a href="contact.html" class="btn btn-small nav-cta" data-pl data-title="Contact" data-magnetic><span>Say hi</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
         <button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
         <div class="nav-progress" id="nav-progress" aria-hidden="true"></div>
     </header>
-    <div class="menu" id="menu" aria-hidden="true"><nav class="menu-inner" aria-label="Mobile"><a href="index.html" data-pl data-title="Home">Home</a><a href="about.html" data-pl data-title="About">About</a><a href="skills.html" data-pl data-title="Skills">Skills</a><a href="work.html" data-pl data-title="Work">Work</a><a href="roblox.html" data-pl data-title="Roblox">Roblox</a><a href="journey.html" data-pl data-title="Journey">Journey</a><a href="contact.html" data-pl data-title="Contact">Contact</a></nav></div>
+    <div class="menu" id="menu" aria-hidden="true">
+        <nav class="menu-inner" aria-label="Mobile">
+            <a href="index.html" data-pl data-title="Home">Home</a>
+            <a href="about.html" data-pl data-title="About">About</a>
+            <a href="skills.html" data-pl data-title="Skills">Skills</a>
+            <a href="work.html" data-pl data-title="Work">Work</a>
+            <a href="roblox.html" data-pl data-title="Roblox">Roblox</a>
+            <a href="journey.html" data-pl data-title="Journey">Journey</a>
+            <a href="contact.html" data-pl data-title="Contact">Contact</a>
+        </nav>
+    </div>
     <main id="top">
-<section class="rbx-hero" id="roblox">
+        <section class="rbx-hero" id="roblox">
             <div class="rbx-wall" id="rbx-wall" aria-hidden="true" data-src="codes index starter-pack offline-rewards backpack egg-shop rebirth daily-rewards store"></div>
             <div class="rbx-hero-in">
                 <div class="status">Roblox Studio developer</div>
-                <h1 class="rbx-hero-title" data-split>Roblox Studio, end to end.</h1>
-                <p class="hero-lead">The scripts that run the game, the UI players tap on and the worlds they walk through. Every screen on this wall comes from my own game.</p>
+                <h1 class="rbx-hero-title" data-split>UI, scripts, graphics, builds.</h1>
+                <p class="hero-lead">I design the interface, script the systems, make the thumbnails and icons, and build the maps. Every screen on this wall comes from my own game.</p>
                 <div class="hero-actions">
                     <a href="#ui" class="btn btn-primary" data-scroll="#ui" data-magnetic>
                         <span>See my UI</span>
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
                     </a>
-                    <a href="#luau" class="btn btn-ghost" data-scroll="#luau" data-magnetic><span>Play the shop demo</span></a>
+                    <a href="#graphics" class="btn btn-ghost" data-scroll="#graphics" data-magnetic><span>See my graphics</span></a>
                 </div>
             </div>
         </section>
-<section class="section" id="studio">
+        <section class="section" id="studio">
             <div class="wrap">
                 <div class="head">
                     <h2 class="h2" data-split>What I do in Studio.</h2>
-                    <p class="head-note" data-reveal>Next to the web and Minecraft work, Roblox is where scripting, UI and building all meet in one project.</p>
+                    <p class="head-note" data-reveal>Four parts of making a Roblox game. Pick one to jump straight to it.</p>
                 </div>
 
                 <div class="rows">
                     <article class="row">
                         <div>
-                            <h3>Scripting</h3>
-                            <p>Gameplay systems in Luau with a clean client and server split. Remotes checked on the server, saved player data, shops, round loops and tools.</p>
+                            <h3><a class="row-link" href="#ui" data-scroll="#ui">Game UI</a></h3>
+                            <p>Bold, colorful interfaces built as ScreenGuis that hold up on phone, tablet and PC, with tweened buttons and menus that feel alive.</p>
                         </div>
-                        <div class="row-tags"><span>Luau</span><span>ModuleScripts</span><span>Remotes</span><span>DataStores</span></div>
+                        <div class="row-tags"><span>ScreenGui</span><span>TweenService</span><span>Mobile-ready</span></div>
                         <span class="row-num" aria-hidden="true">01</span>
                     </article>
                     <article class="row">
                         <div>
-                            <h3>Game UI</h3>
-                            <p>Bold, colorful interfaces built as ScreenGuis that hold up on phone, tablet and PC, with tweened buttons and menus that feel alive.</p>
+                            <h3><a class="row-link" href="#luau" data-scroll="#luau">Scripting</a></h3>
+                            <p>Gameplay systems in Luau with a clean client and server split. Remotes checked on the server, saved player data, shops, round loops and tools.</p>
                         </div>
-                        <div class="row-tags"><span>ScreenGui</span><span>TweenService</span><span>Mobile-ready</span></div>
+                        <div class="row-tags"><span>Luau</span><span>ModuleScripts</span><span>Remotes</span><span>DataStores</span></div>
                         <span class="row-num" aria-hidden="true">02</span>
                     </article>
                     <article class="row">
                         <div>
-                            <h3>Building</h3>
+                            <h3><a class="row-link" href="#graphics" data-scroll="#graphics">Graphics</a></h3>
+                            <p>Thumbnails, game icons and update art. One clear idea per image, readable at the size it shows up on the Roblox home page.</p>
+                        </div>
+                        <div class="row-tags"><span>Thumbnails</span><span>Icons</span><span>Update art</span></div>
+                        <span class="row-num" aria-hidden="true">03</span>
+                    </article>
+                    <article class="row">
+                        <div>
+                            <h3><a class="row-link" href="#building" data-scroll="#building">Building</a></h3>
                             <p>Maps, lobbies and props built right in Studio, with care for lighting, scale and how players actually move through the space.</p>
                         </div>
                         <div class="row-tags"><span>Parts</span><span>Terrain</span><span>Lighting</span><span>Level design</span></div>
-                        <span class="row-num" aria-hidden="true">03</span>
+                        <span class="row-num" aria-hidden="true">04</span>
                     </article>
                 </div>
             </div>
         </section>
-<section class="section" id="ui">
+        <section class="section" id="ui">
             <div class="wrap">
                 <div class="head">
                     <h2 class="h2" data-split>UI from my own game.</h2>
@@ -122,7 +150,7 @@
                 </div>
             </div>
         </section>
-<section class="section" id="luau">
+        <section class="section" id="luau">
             <div class="wrap">
                 <div class="head">
                     <h2 class="h2" data-split>Server decides, client asks.</h2>
@@ -163,7 +191,7 @@
                                         </div>
                                     </div>
                                 </div>
-<div class="rbx-toast" id="rbx-toast" aria-live="polite"></div>
+                                <div class="rbx-toast" id="rbx-toast" aria-live="polite"></div>
                             </div>
                         </div>
                         <div class="rbx-out-win" data-reveal>
@@ -180,11 +208,80 @@
 <pre class="code" id="rbx-code"><code><span class="ln"><span class="k">local</span> ReplicatedStorage = game:<span class="f">GetService</span>(<span class="s">"ReplicatedStorage"</span>)</span><span class="ln"><span class="k">local</span> Players = game:<span class="f">GetService</span>(<span class="s">"Players"</span>)</span><span class="ln"> </span><span class="ln"><span class="k">local</span> Items = <span class="f">require</span>(ReplicatedStorage.Shared.Items)</span><span class="ln"><span class="k">local</span> Purchase = ReplicatedStorage.Remotes.Purchase</span><span class="ln"> </span><span class="ln"><span class="k">local</span> COOLDOWN = <span class="n">0.5</span></span><span class="ln"><span class="k">local</span> lastBuy = {}</span><span class="ln"> </span><span class="ln">Purchase.OnServerInvoke = <span class="k">function</span>(player, itemId)</span><span class="ln">    <span class="k">if</span> <span class="f">typeof</span>(itemId) ~= <span class="s">"string"</span> <span class="k">then return false</span>, <span class="s">"Bad request"</span> <span class="k">end</span></span><span class="ln">    <span class="k">local</span> item = Items[itemId]</span><span class="ln">    <span class="k">if not</span> item <span class="k">then return false</span>, <span class="s">"Unknown item"</span> <span class="k">end</span></span><span class="ln"> </span><span class="ln">    <span class="k">local</span> now = os.<span class="f">clock</span>()</span><span class="ln">    <span class="k">if</span> (lastBuy[player] <span class="k">or</span> <span class="n">0</span>) + COOLDOWN > now <span class="k">then return false</span>, <span class="s">"Slow down"</span> <span class="k">end</span></span><span class="ln">    lastBuy[player] = now</span><span class="ln"> </span><span class="ln">    <span class="k">local</span> cash = player.leaderstats.Cash</span><span class="ln">    <span class="k">if</span> cash.Value &lt; item.price <span class="k">then return false</span>, <span class="s">"Not enough cash"</span> <span class="k">end</span></span><span class="ln"> </span><span class="ln">    cash.Value -= item.price</span><span class="ln">    item.<span class="f">grant</span>(player)</span><span class="ln">    <span class="k">return true</span></span><span class="ln"><span class="k">end</span></span><span class="ln"> </span><span class="ln">Players.PlayerRemoving:<span class="f">Connect</span>(<span class="k">function</span>(player)</span><span class="ln">    lastBuy[player] = <span class="k">nil</span></span><span class="ln"><span class="k">end</span>)</span></code></pre>
                     </div>
                 </div>
+            </div>
+        </section>
+        <section class="section gfx" id="graphics">
+            <div class="wrap">
+                <div class="head">
+                    <h2 class="h2" data-split>Thumbnails and icons.</h2>
+                    <p class="head-note" data-reveal>The part players see before they ever press Play. Shuffled on every visit.</p>
+                </div>
+            </div>
+            <div class="gfx-wall" id="gfx-wall">
+                <figure class="gfx-item"><img src="assets/img/graphics/protein-empire.webp" alt="Build a Protein Empire thumbnail: a bodybuilder hugging a giant purple protein tub while cash flies out" width="800" height="450" loading="lazy" draggable="false"></figure>
+                <figure class="gfx-item"><img src="assets/img/graphics/sleep-kill.webp" alt="Thumbnail of a sleeping character with a red Kill button over the bed" width="338" height="187" loading="lazy" draggable="false"></figure>
+                <figure class="gfx-item"><img src="assets/img/graphics/grow-a-hero-icon.webp" alt="Grow a Hero Fighter icon: a brick-built robot lifting a barbell under a rainbow counter" width="512" height="512" loading="lazy" draggable="false"></figure>
+                <figure class="gfx-item"><img src="assets/img/graphics/ant-army.webp" alt="Thumbnail of a robot ant leading a long line of ants through a meadow" width="342" height="187" loading="lazy" draggable="false"></figure>
+                <figure class="gfx-item"><img src="assets/img/graphics/bankrupt.webp" alt="Bankrupt thumbnail: a panicking shop owner next to a falling red chart" width="800" height="450" loading="lazy" draggable="false"></figure>
+                <figure class="gfx-item"><img src="assets/img/graphics/noob-to-goat.webp" alt="Noob to Goat thumbnail: a basketball rookie turning into two champions" width="338" height="184" loading="lazy" draggable="false"></figure>
+                <figure class="gfx-item"><img src="assets/img/graphics/pre-workout.webp" alt="Pre-workout comparison thumbnail: a worn 1.2 rated tub against a clean 10 out of 10 one" width="800" height="450" loading="lazy" draggable="false"></figure>
+                <figure class="gfx-item"><img src="assets/img/graphics/dirtbike-crash.webp" alt="Thumbnail of a dirt bike breaking apart in mid-air and throwing its rider" width="338" height="184" loading="lazy" draggable="false"></figure>
+                <figure class="gfx-item"><img src="assets/img/graphics/top-soccer-icon.webp" alt="Top Soccer icon: a player kicking a ball straight at the camera" width="512" height="512" loading="lazy" draggable="false"></figure>
+                <figure class="gfx-item"><img src="assets/img/graphics/car-company.webp" alt="Build a Car Company thumbnail split between a global empire and a race track" width="566" height="312" loading="lazy" draggable="false"></figure>
+                <figure class="gfx-item"><img src="assets/img/graphics/punch-face.webp" alt="First-person thumbnail of a punch landing on a character" width="340" height="186" loading="lazy" draggable="false"></figure>
+                <figure class="gfx-item"><img src="assets/img/graphics/protein-empire-update.webp" alt="Build a Protein Empire update thumbnail: two rival owners shaking hands over a contract" width="800" height="450" loading="lazy" draggable="false"></figure>
+                <figure class="gfx-item"><img src="assets/img/graphics/coaster-cart.webp" alt="Thumbnail of two characters launched off a roller coaster in a cart" width="338" height="183" loading="lazy" draggable="false"></figure>
+                <figure class="gfx-item"><img src="assets/img/graphics/basketball-shot.webp" alt="Thumbnail of a one percent basketball shot flying toward the hoop" width="517" height="285" loading="lazy" draggable="false"></figure>
+                <figure class="gfx-item"><img src="assets/img/graphics/too-much-protein.webp" alt="Too Much Protein thumbnail: a huge character spilling a green shaker" width="800" height="450" loading="lazy" draggable="false"></figure>
+            </div>
+        </section>
+        <section class="section" id="building">
+            <div class="wrap">
+                <div class="head">
+                    <h2 class="h2" data-split>Maps, part by part.</h2>
+                    <p class="head-note" data-reveal>A small demo map that builds itself. Click to add your own parts, and drag the clock to change the lighting.</p>
+                </div>
+
+                <div class="map" data-reveal>
+                    <div class="map-view">
+                        <div class="chat-bar"><i></i><i></i><i></i><span>Workspace / Map</span></div>
+                        <canvas class="map-canvas" id="map-canvas" role="img" aria-label="Isometric demo map with a house, trees, lamps and a pond, built from colored parts"></canvas>
+                    </div>
+                    <div class="map-side">
+                        <div class="map-panel">
+                            <h3 class="map-label">Explorer</h3>
+                            <ul class="map-tree">
+                                <li><button type="button" class="map-node" data-group="house"><span>House</span><b data-parts="house">0</b></button></li>
+                                <li><button type="button" class="map-node" data-group="trees"><span>Trees</span><b data-parts="trees">0</b></button></li>
+                                <li><button type="button" class="map-node" data-group="lamps"><span>Lamps</span><b data-parts="lamps">0</b></button></li>
+                                <li><button type="button" class="map-node" data-group="yours"><span>Your parts</span><b data-parts="yours">0</b></button></li>
+                            </ul>
+                        </div>
+                        <div class="map-panel">
+                            <h3 class="map-label">Color</h3>
+                            <div class="map-swatches" role="group" aria-label="Part color">
+                                <button type="button" class="map-swatch" data-color="#c4281c" aria-label="Red" aria-pressed="true"></button>
+                                <button type="button" class="map-swatch" data-color="#f5cd30" aria-label="Yellow" aria-pressed="false"></button>
+                                <button type="button" class="map-swatch" data-color="#2f7fd6" aria-label="Blue" aria-pressed="false"></button>
+                                <button type="button" class="map-swatch" data-color="#4b974b" aria-label="Green" aria-pressed="false"></button>
+                                <button type="button" class="map-swatch" data-color="#f2f3f3" aria-label="White" aria-pressed="false"></button>
+                            </div>
+                        </div>
+                        <div class="map-panel">
+                            <label class="map-label" for="map-clock">ClockTime <output id="map-time" for="map-clock">14:00</output></label>
+                            <input class="map-clock" id="map-clock" type="range" min="0" max="24" step="0.25" value="14">
+                        </div>
+                        <div class="map-actions">
+                            <button type="button" class="btn btn-small btn-ghost" id="map-undo"><span>Undo</span></button>
+                            <button type="button" class="btn btn-small btn-ghost" id="map-rebuild"><span>Rebuild</span></button>
+                        </div>
+                    </div>
+                </div>
 
                 <a class="more code-cta" href="contact.html" data-pl data-title="Contact" data-reveal><span>Got a Roblox game to build?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
             </div>
         </section>
-<a class="next" href="journey.html" data-pl data-title="Journey"><span>Next page</span><strong>Journey</strong><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+        <a class="next" href="journey.html" data-pl data-title="Journey"><span>Next page</span><strong>Journey</strong><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
     </main>
     <footer class="footer">
         <div class="wrap footer-in">
@@ -194,7 +291,8 @@
             </button>
         </div>
     </footer>
-    <div id="project-page" hidden></div><div class="work-preview" id="work-preview" hidden></div>
+    <div id="project-page" hidden></div>
+    <div class="work-preview" id="work-preview" hidden></div>
     <script src="js/vendor/gsap.min.js"></script>
     <script src="js/vendor/ScrollTrigger.min.js"></script>
     <script src="js/vendor/lenis.min.js"></script>
